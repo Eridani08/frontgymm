@@ -1,16 +1,15 @@
 {
   "files": {
     "main.css": "/frontgymm/static/css/main.80bdd919.css",
-    "main.js": "/frontgymm/static/js/main.8d17473f.js",
+    "main.js": "/frontgymm/static/js/main.e677aa68.js",
     "static/js/453.69308bcd.chunk.js": "/frontgymm/static/js/453.69308bcd.chunk.js",
-    "static/media/logo.svg": "/frontgymm/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/frontgymm/index.html",
     "main.80bdd919.css.map": "/frontgymm/static/css/main.80bdd919.css.map",
-    "main.8d17473f.js.map": "/frontgymm/static/js/main.8d17473f.js.map",
+    "main.e677aa68.js.map": "/frontgymm/static/js/main.e677aa68.js.map",
     "453.69308bcd.chunk.js.map": "/frontgymm/static/js/453.69308bcd.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.80bdd919.css",
-    "static/js/main.8d17473f.js"
+    "static/js/main.e677aa68.js"
   ]
 }
